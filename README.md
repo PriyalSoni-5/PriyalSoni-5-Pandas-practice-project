@@ -1,12 +1,13 @@
 ﻿# PriyalSoni-5-Pandas-practice-project
-# Pandas Daily Practice
+# Pandas Practice Repository
 
-A personal practice repository where I build fluency in **pandas** through daily exercises, small datasets, and solved practice problems. The focus is on understanding core data manipulation concepts thoroughly rather than rushing through shortcuts.
+An active practice notebook where I test and learn data manipulation, cleaning, and analysis functions in Python using Pandas.
 
-## What This Repo Covers
+## Dataset
+Health care dataset — used to practice real-world tabular data workflows.
 
-* **Inspection & Summary:** `head()`, `info()`, `describe()`, shapes, data types, and missing value checks
-* **Indexing & Filtering:** Boolean conditions, `.loc[]` and `.iloc[]`, sorting, and selecting subsets
-* **Data Cleaning:** Handling missing values (`isna()`, `fillna()`, `dropna()`), duplicates, and type casting
-* **Transformations & Aggregations:** `groupby()`, aggregations, new calculated columns, and reshaping (`merge()`, `concat()`, `pivot_table()`)
-* **Practice Sets:** Step-by-step solutions and dry-run notes for common data manipulation patterns
+## What I Practice Here
+Data inspection (`info()`, `describe()`, `isna()`), filtering (`.loc[]`, `.iloc[]`, boolean indexing), grouping and aggregation (`groupby()`, `agg()`, `value_counts()`), and merging/transforming columns (`apply()`, `merge()`).
+
+## Files
+`[pandas].ipynb` — My main working notebook for Pandas exercises.
